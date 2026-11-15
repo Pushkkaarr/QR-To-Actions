@@ -1,0 +1,1 @@
+QR-To-Actions is an interoperability layer for geospatial deep-link orchestration, deterministically transfiguring Google Maps place identifiers into QR-encoded review-entry vectors across the mobile application and web-runtime continuum.
