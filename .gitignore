@@ -4,6 +4,7 @@ backend/node_modules
 frontend/.env
 frontend/node_modules
 # dependencies
+frontend/.next
 /node_modules
 /.pnp
 .pnp.*
@@ -42,3 +43,4 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+frontend/.next/dev/trace
