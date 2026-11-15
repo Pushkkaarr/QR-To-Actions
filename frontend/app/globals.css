@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+:root { --background: #f5f2eb; --foreground: #12252f; --ink: #12252f; --coral: #ff6b4a; --line: #d7d1c6; }
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+* { box-sizing: border-box; }
+.shell { max-width: 1120px; margin: auto; padding: 28px 32px 22px; min-height: 100vh; display: flex; flex-direction: column; }
+.topbar, footer { display: flex; align-items: center; justify-content: space-between; font-size: 13px; font-weight: 700; letter-spacing: .02em; }
+.brand-mark { display: grid; place-items: center; width: 28px; height: 28px; margin-right: 9px; border-radius: 50%; background: var(--coral); color: white; font-size: 20px; }
+.topbar > span:nth-child(2) { margin-right: auto; font-size: 18px; letter-spacing: -.04em; }.accent, em { color: var(--coral); font-style: normal; }.topbar-tag { color: #8e8a81; font-size: 10px; letter-spacing: .14em; }
+.hero { max-width: 650px; padding: 112px 0 64px; }.eyebrow { color: var(--coral); text-transform: uppercase; letter-spacing: .18em; font-size: 11px; font-weight: 700; }.hero h1 { margin: 14px 0 18px; font-size: clamp(52px, 8vw, 88px); line-height: .94; letter-spacing: -.08em; }.intro { max-width: 470px; color: #687278; line-height: 1.65; font-size: 16px; }
+.workspace { display: grid; grid-template-columns: 1.1fr .9fr; gap: 18px; }.card { border: 1px solid var(--line); border-radius: 4px; background: rgba(255,255,255,.48); padding: 32px; min-height: 390px; }.form-card { display: flex; flex-direction: column; }.step { display: flex; align-items: center; gap: 12px; margin-bottom: 60px; font-size: 14px; }.step span { color: var(--coral); font-size: 11px; font-weight: 700; letter-spacing: .1em; }.card label { margin-bottom: 12px; font-size: 13px; font-weight: 700; }.card input { width: 100%; padding: 16px 0; border: 0; border-bottom: 1px solid #a9a49a; outline: 0; background: transparent; color: var(--ink); font-size: 15px; }.card input:focus { border-color: var(--coral); }.hint, .result-message { color: #7d827e; font-size: 12px; line-height: 1.5; }.card button { margin-top: auto; padding: 17px 20px; border: 0; border-radius: 2px; background: var(--ink); color: white; cursor: pointer; font-weight: 700; text-align: left; }.card button:hover { background: var(--coral); }.card button:disabled { opacity: .6; cursor: wait; }.error { color: #bd3b2b; font-size: 12px; }.result-card { display: flex; flex-direction: column; align-items: center; }.result-card .step { align-self: stretch; }.empty { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #8d918d; text-align: center; }.empty-icon { margin-bottom: 14px; color: var(--coral); font-size: 64px; line-height: 1; }.empty p { margin: 0 0 6px; color: var(--ink); font-size: 14px; font-weight: 700; }.empty small { font-size: 12px; }.qr-frame { width: 190px; height: 190px; padding: 12px; background: white; }.qr-frame img { width: 100%; height: 100%; }.status { margin-top: 16px; font-size: 11px; font-weight: 700; }.success { color: #287c5b; }.warning { color: #ad6d21; }.result-message { max-width: 290px; margin: 8px 0 14px; text-align: center; }.download { padding: 10px 14px; border: 1px solid var(--ink); color: var(--ink); font-size: 12px; font-weight: 700; text-decoration: none; }.download:hover { background: var(--ink); color: white; }footer { margin-top: auto; padding-top: 64px; color: #8e8a81; font-size: 11px; font-weight: 400; }footer span:last-child { text-align: right; }
+.review-link { color: var(--coral); font-size: 12px; font-weight: 700; text-decoration: none; margin-bottom: 12px; }.review-link:hover { text-decoration: underline; }
+.platform-label { margin-top: 20px; }.card select { width: 100%; padding: 12px 0; border: 0; border-bottom: 1px solid #a9a49a; background: transparent; color: var(--ink); font-size: 13px; }
+.open-page { min-height: 100vh; display: grid; place-items: center; padding: 24px; background: var(--background); color: var(--ink); }.open-card { max-width: 420px; padding: 36px; border: 1px solid var(--line); background: rgba(255,255,255,.55); text-align: center; }.open-card .brand-mark { margin: 0 auto 18px; }.open-card .eyebrow { margin: 0; }.open-card h1 { margin: 14px 0 10px; font-size: 30px; letter-spacing: -.05em; }.open-card p:not(.eyebrow) { color: #687278; font-size: 14px; line-height: 1.5; }.open-button, .open-fallback { display: block; padding: 14px 18px; font-size: 13px; font-weight: 700; text-decoration: none; }.open-button { margin-top: 24px; background: var(--ink); color: white; }.open-fallback { color: var(--coral); }
+@media (max-width: 700px) { .shell { padding: 22px 18px; }.hero { padding: 80px 0 42px; }.workspace { grid-template-columns: 1fr; }.card { min-height: 350px; padding: 24px; }.step { margin-bottom: 40px; }footer { gap: 20px; align-items: flex-start; flex-direction: column; }footer span:last-child { text-align: left; } }
